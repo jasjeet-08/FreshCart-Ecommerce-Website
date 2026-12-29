@@ -18,9 +18,10 @@ SYSTEM REQUIREMENTS
 2. PHP 8+
 3. MySQL
 4. Web Browser (Chrome/Firefox/Edge)
-5. 
+   
 INSTALLATION INSTRUCTIONS
-STEP 1 Install XAMPP.
+
+STEP 1 Install XAMPP. 
 STEP 2 Copy the FreshCart folder into: htdocs
 STEP 3 Start Apache and MySQL from the XAMPP Control Panel.
 STEP 4 Open phpMyAdmin in your browser:
@@ -37,7 +38,7 @@ To make a user admin:
 2. Open users table
 3. Edit role field
 4. Change role from: customer to: admin
-5. 
+   
 PROJECT FEATURES
 
 CUSTOMER FEATURES
